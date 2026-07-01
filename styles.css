@@ -1,0 +1,96 @@
+body {
+    font-family: "Manrope", sans-serif;
+    background-color: hsl(218, 23%, 16%);
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.card {
+    background-color: hsl(216, 21%, 19%);
+    width: 500px;
+    height: 250px;
+    padding: 50px;
+    border-radius: 18px;
+
+}
+
+h2 {
+    color: hsl(150, 100%, 66%);
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+p {
+    color: hsl(193, 38%, 86%);
+    text-align: center;
+    font-size: 28px;
+    width: 100%;
+    height: 60%;
+}
+
+.pattern-card {
+    justify-self: center;
+}
+
+.image-card {
+    display: grid;
+    background-color: hsl(150, 100%, 66%);
+    justify-self: center;
+    border-radius: 50%;
+    padding: 18px;
+    height: auto;
+    margin-top: 22px;
+}
+
+.desktop-image {
+    display: block;
+}
+
+.mobile-image {
+    display: none;
+}
+
+
+@media (max-width: 375px) {
+
+
+
+    .card {
+        width: 350px;
+        height: 250px;
+        padding: 25px;
+        margin: 25px;
+    }
+
+    h2 {
+        font-size: 10px;
+    }
+
+    p {
+        margin-top: 1em;
+        font-size: 20px;
+        height: 50%;
+    }
+
+    .desktop-image {
+        display: none;
+    }
+    
+    .mobile-image {
+        width: auto;
+        display: block;
+    }
+
+    .image-card {
+        margin-top: 42px;
+    }
+}
